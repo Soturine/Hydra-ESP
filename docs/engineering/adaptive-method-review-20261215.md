@@ -20,3 +20,7 @@ For permitted material changes inspect actual requirements, code, decisions and 
 ## Research leads (recheck at adoption)
 - https://csrc.nist.gov/Projects/ssdf
 - https://www.nist.gov/cyberframework
+
+## Defensive provenance and preservation review (NOT_RUN)
+
+Establish upstream attribution, license, local modifications and the scope of permitted maintenance before proposing changes. Review static documentation and dependency/asset provenance, avoiding exposure of secrets and operationally dangerous examples. A successful build would not prove safety or authorization. Choose preservation, documentary clarification or removal of sensitive content as warranted; record uncertainties. No flash, radio/network experiments, credential collection or improvement of offensive features. [NIST SSDF](https://csrc.nist.gov/Projects/ssdf).
